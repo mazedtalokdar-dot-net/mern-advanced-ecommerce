@@ -1,0 +1,76 @@
+1.To create ur first admin with post follow these step
+Method: POST
+
+URL: http://localhost:5000/api/auth/register
+
+Headers: Ensure Content-Type is set to application/json
+
+Body (Raw JSON): Paste this exact JSON payload into the body to create your admin account:
+{
+  "firstName": "Super",
+  "lastName": "Admin",
+  "email": "admin@gmail.com",
+  "password": "Admin@000",
+  "role": "admin",
+  "phone": "01571150215"
+}
+
+
+2.Category info
+{
+    "name": "Loafer",
+    "slug": "loafer",
+    "parentCategory": null,
+    "_id": "69ece49fb6e007e3a7431a4c",
+    "createdAt": "2026-04-25T15:58:23.130Z",
+    "updatedAt": "2026-04-25T15:58:23.130Z",
+    "__v": 0
+}
+3.sub category for a loafer info
+{
+    "name": " Premiuam Loafer",
+    "slug": "premiuam-loafer",
+    "parentCategory": "69ece49fb6e007e3a7431a4c",
+    "_id": "69ece661b6e007e3a7431a4f",
+    "createdAt": "2026-04-25T16:05:53.497Z",
+    "updatedAt": "2026-04-25T16:05:53.497Z",
+    "__v": 0
+}
+4.1st Product insertion info
+{
+    "name": "Classic Leather Tassel Loafer",
+    "description": "Handcrafted premium leather loafer perfect for formal and semi-formal occasions.",
+    "category": "69ece661b6e007e3a7431a4f",
+    "basePrice": 120,
+    "images": [
+        "https://example.com/images/loafer-front.jpg",
+        "https://example.com/images/loafer-side.jpg"
+    ],
+    "variants": [
+        {
+            "color": "Brown",
+            "size": "40",
+            "sku": "LOAF-TAS-BRN-40",
+            "stock": 2,
+            "_id": "69ece905c9c9d1ec44875223"
+        },
+        {
+            "color": "Brown",
+            "size": "41",
+            "sku": "LOAF-TAS-BRN-41",
+            "stock": 0,
+            "_id": "69ece905c9c9d1ec44875224"
+        },
+        {
+            "color": "Black",
+            "size": "40",
+            "sku": "LOAF-TAS-BLK-40",
+            "stock": 5,
+            "_id": "69ece905c9c9d1ec44875225"
+        }
+    ],
+    "_id": "69ece905c9c9d1ec44875222",
+    "createdAt": "2026-04-25T16:17:09.307Z",
+    "updatedAt": "2026-04-25T16:17:09.307Z",
+    "__v": 0
+}

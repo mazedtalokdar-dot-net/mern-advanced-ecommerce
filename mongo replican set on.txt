@@ -1,0 +1,26 @@
+=> Config file updation
+1.Find your mongod.cfg file (usually in C:\Program Files\MongoDB\Server\8.0\bin\)
+2.Open it with Notepad (as Administrator).
+
+3.Add these lines to the file:
+
+replication:
+  replSetName: "rs0"
+
+=> Restart the MongoDB service:
+
+4.Open Task Manager > Services tab.
+
+5.Find MongoDB
+
+6.Right-click and select Restart.
+
+7.open your default cmd using win+r
+
+8.Run the initiation command again:
+
+rs.initiate()
+
+9.check status using this command
+
+rs.status()

@@ -1,0 +1,4 @@
+_id,firstName,lastName,email,passwordHash,role,phone,createdAt,updatedAt,__v,isAdmin
+69ece260880e07d5044154ec,Super,Admin,admin@gmail.com,$2a$10$3pWO2ku4Gb3UshOylzH5Fem5ArKJ4QykHs4/A8ycJ9CYTPcuKXhCK,admin,01571150215,2026-04-25T15:48:48.661Z,2026-04-25T15:48:48.661Z,0,true
+69ee2943512b226636d157ff,Abdul,Mazed,mazed000@gmail.com,$2a$10$tHevdD1USoEbWAb0v2BN2u6O7RCE12CBKym0H/f4N/LRMLpRvvJdi,customer,,2026-04-26T15:03:31.511Z,2026-04-26T15:03:31.511Z,0,
+69ef9c1a11dd661333c5d7b5,User,01,user01@gmail.com,$2a$10$6Zj7QMDkNhBVN1YYp./dQuErAfxQrAWDveKFPoopKM/e1/MyokwhK,customer,,2026-04-27T17:25:46.297Z,2026-04-27T17:25:46.297Z,0,
